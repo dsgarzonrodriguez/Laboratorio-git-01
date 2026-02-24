@@ -11,4 +11,14 @@ Escuchar música
 
 Tocar la guitarra 🎸
 
+🎨 También me encanta el arte estilo pixel art, me recuerda mucho a mi infancia y a los videojuegos clásicos.
+
+Aquí una pequeña muestra en ASCII:
+
+    /\_/\           ___
+   = o_o =_______    \ \  -Julie Rhodes-
+    __^      __(  \.__) )
+(@)<_____>__(_____)____/
+
+
 🐱 Y algo muy importante: me gustan mucho los gatos.
